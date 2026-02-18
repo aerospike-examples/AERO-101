@@ -1,4 +1,4 @@
-FROM ubuntu:24.04 AS build
+FROM ubuntu:24.04@sha256:d1e2e92c075e5ca139d51a140fff46f84315c0fdce203eab2807c7e495eff4f9 AS build
 
 # remove default ubuntu user
 RUN touch /var/mail/ubuntu && \
@@ -76,7 +76,7 @@ RUN chown -R ${ED_UID} ${HOME} /etc/aerospike /opt/aerospike /var/log/aerospike 
     chmod +x /usr/local/bin/start.sh /usr/local/bin/start_web.sh
 
 
-FROM ubuntu:24.04 AS final
+FROM ubuntu:24.04@sha256:d1e2e92c075e5ca139d51a140fff46f84315c0fdce203eab2807c7e495eff4f9 AS final
 
 USER root
 
