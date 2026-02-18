@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /projects/server
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /projects/website
+    schedule:
+      interval: daily
